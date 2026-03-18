@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.log
+screenshot.png
+__pycache__/
+.pytest_cache/
+.aegis/
